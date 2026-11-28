@@ -1,0 +1,50 @@
+apply plugin: 'com.android.application'
+
+// Version shown on the phone. Bump both numbers for every APK you share (scripts/build-apk.sh reads the name).
+def gameVersionCode = 1
+def gameVersionName = '0.1'
+
+android {
+    namespace 'com.g11k.corrida'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.g11k.corrida'
+        minSdk 21
+        targetSdk 36
+        versionCode gameVersionCode
+        versionName gameVersionName
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            // Personal sideloaded build: signed with this machine's debug key so new versions install over old ones.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    // full: the game. dev: the same game plus validation shortcuts (dev_menu), installs beside it.
+    flavorDimensions 'edition'
+    productFlavors {
+        full {
+            dimension 'edition'
+        }
+        dev {
+            dimension 'edition'
+            applicationIdSuffix '.dev'
+            versionNameSuffix '-dev'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+    }
+}

@@ -1,0 +1,52 @@
+total 19008 neg 5114 pos 13894
+NEG ads 1036 of 5114 | 1-2 stars: 805
+NEG pay_to_win 551 of 5114 | 1-2 stars: 416
+NEG energy_timers 168 of 5114 | 1-2 stars: 123
+NEG controls 563 of 5114 | 1-2 stars: 356
+NEG crash_bug 534 of 5114 | 1-2 stars: 396
+NEG difficulty 423 of 5114 | 1-2 stars: 304
+NEG repetition 299 of 5114 | 1-2 stars: 203
+NEG battery_perf 175 of 5114 | 1-2 stars: 121
+NEG internet_required 221 of 5114 | 1-2 stars: 180
+NEG progress_lost 276 of 5114 | 1-2 stars: 227
+NEG kids_unsafe_content 98 of 5114 | 1-2 stars: 81
+POS fun_addictive 2764 of 13894
+POS short_sessions 449 of 13894
+POS upgrades_progress 878 of 13894
+POS simple_controls 245 of 13894
+POS offline_ok 276 of 13894
+POS kids_family 337 of 13894
+POS graphics_style 1038 of 13894
+POS challenge_skill 664 of 13894
+POS variety_events 374 of 13894
+POS nostalgia 973 of 13894
+POS physics_driving 687 of 13894
+POS reward_daily 460 of 13894
+('gp', 'brownmonster.app.game.rushrally3') 933
+('gp', 'com.CarXTech.highWay') 926
+('gp', 'com.CoolAwesomeFun.KidsRacing') 766
+('gp', 'com.StudioFurukawa.PixelCarRacer') 960
+('gp', 'com.budgestudios.googleplay.BudgeRacing') 951
+('gp', 'com.ea.game.nfs14_row') 929
+('gp', 'com.fingersoft.hcr2') 912
+('gp', 'com.fingersoft.hillclimb') 963
+('gp', 'com.gameloft.android.ANMP.GloftA9HM') 908
+('gp', 'com.kiloo.subwaysurf') 971
+('gp', 'com.nicolaigd.retrohighway') 600
+('gp', 'com.nintendo.zaka') 953
+('gp', 'com.rectfy.birdybird') 836
+('gp', 'com.skgames.trafficracer') 979
+('gp', 'com.vectorunit.cobalt.googleplay') 873
+('gp', 'com.yodo1.crossyroad') 849
+('gp', 'io.studyo.mathrace3D') 14
+('ios', '1146465836') 500
+('ios', '1163605498') 205
+('ios', '1208851868') 30
+('ios', '1293634699') 500
+('ios', '1399253988') 500
+('ios', '512939461') 500
+('ios', '547101139') 500
+('ios', '564540143') 500
+('ios', '805603214') 500
+('ios', '883393043') 450
+('ios', '924373886') 500

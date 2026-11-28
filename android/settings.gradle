@@ -1,0 +1,2 @@
+rootProject.name = 'VoltaAoMundo'
+include ':app'

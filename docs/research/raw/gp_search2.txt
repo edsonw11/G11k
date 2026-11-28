@@ -1,0 +1,6 @@
+Retro Highway ['com.nicolaigd.retrohighway', 'com.skgames.trafficrider', 'com.topfreegames.bikeracefreeworld', 'com.CarXTech.highWay', 'com.skgames.trafficracer', 'com.mrqwak.retroracing2.pro']
+Enduro retro racing pixel ['com.StudioFurukawa.PixelCarRacer', 'com.pixeldev.APEXRacers', 'com.pixel.pixelxracer.pixelracer', 'com.agateau.tinywheels.android', 'com.Breloomgames.Pixel_Racing', 'com.ym.pixelracing3d']
+Pixel car racer ['com.StudioFurukawa.PixelCarRacer', 'com.pixeldev.APEXRacers', 'com.rfentertainment.estilobr', 'com.naturalmotion.customstreetracer2', 'com.pixelperfectdude.htdrive', 'game.revani.racemaxpro']
+Rovio math racing ['io.studyo.mathrace3D', 'com.VionixStudio.MathRace', 'com.hiedu.testgameapp', 'com.randomappsinc.mathrace', 'com.oxfordeduvision.mathrun', 'org.urga.racemat']
+Splash math racing ['com.splash.kids.education.learning.games.free.multiplication.reading.math.grade.app.splashmath', 'io.studyo.mathrace3D', 'com.randomappsinc.mathrace', 'com.VionixStudio.MathRace', 'com.splashmath.parent.educational.math.learning.games', 'com.hiedu.testgameapp']
+Spanish learning kids game ['net.studycat.funspanish', 'com.MagicalTranslations.FabuLingua', 'com.chungaboo.spanishschoolbus', 'com.funbox.spanishforkid', 'com.kidslanguageclub.spanishforkids', 'ns.com.spanishforkids']

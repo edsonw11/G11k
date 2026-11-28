@@ -1,0 +1,16 @@
+com.fingersoft.hcr2 912
+com.skgames.trafficracer 979
+com.kiloo.subwaysurf 971
+com.gameloft.android.ANMP.GloftA9HM 908
+com.nintendo.zaka 953
+com.ea.game.nfs14_row 929
+com.vectorunit.cobalt.googleplay 873
+brownmonster.app.game.rushrally3 933
+com.yodo1.crossyroad 849
+com.nicolaigd.retrohighway 600
+com.CarXTech.highWay 926
+com.budgestudios.googleplay.BudgeRacing 951
+com.CoolAwesomeFun.KidsRacing 766
+io.studyo.mathrace3D 14
+com.rectfy.birdybird 836
+com.StudioFurukawa.PixelCarRacer 960
