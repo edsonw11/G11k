@@ -37,7 +37,7 @@ The first race (Brasil) is the invisible tutorial: the first 20 s have no traffi
 
 | # | Country | Road and scenery | Weather schedule | Words |
 |---|---|---|---|---|
-| 1 | Brasil | coast, palm trees, Cristo | day, sunset, night + tunnel, rain | pt to en basics |
+| 1 | Brasil | coast, palm trees, Pão de Açúcar | day, sunset, night + tunnel, rain | pt to en basics |
 | 2 | Estados Unidos | desert highway, NY skyline | day, noon, sunset, night | en |
 | 3 | México | cactus, pyramids, colorful towns | sun, sunset, night | es |
 | 4 | Canadá | pine forest, lakes | day, snow, night snow | en |
