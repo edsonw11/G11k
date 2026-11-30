@@ -1,6 +1,8 @@
 package com.g11k.corrida.render;
 
 import android.graphics.Canvas;
+import com.g11k.corrida.game.BannerPlacement;
+import com.g11k.corrida.game.Layout;
 import com.g11k.corrida.look.EnvLook;
 import com.g11k.corrida.race.Banners;
 import com.g11k.corrida.track.Weather;
@@ -18,9 +20,9 @@ final class BannerRenderer {
         if (text == null) return;
         float pop = Math.min(1f, (Banners.SHOW_TIME - f.race.banners.timeLeft()) * 6);
         int scale = pop < 1 ? 2 : 3;
-        while (scale > 1 && PixelFont.width(text, scale) > f.w - 12) scale--;
         float y = f.top + (f.race.lights.bulbShowing() ? 116 : 52) - (float) Math.abs(Math.sin(f.race.clock * 5)) * 3;
-        k.text(c, text, f.half, y, scale, color(text));
+        float[] spot = BannerPlacement.place(text, scale, f.w, y, Layout.exitChip(f.top));
+        k.textLeft(c, text, spot[0], spot[1], (int) spot[2], color(text));
     }
 
     static int color(String text) {

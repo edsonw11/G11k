@@ -134,6 +134,11 @@ public final class Layout {
         return new float[]{4, viewH - 30, viewW - 8, 24};
     }
 
+    /** Width of a text in the 5x7 pixel font at this scale: 6 pixels per letter, minus the last gap. */
+    public static int pixelTextWidth(String text, int scale) {
+        return text.length() * 6 * scale - scale;
+    }
+
     public static boolean inside(float[] r, float x, float y) {
         return x >= r[0] && x <= r[0] + r[2] && y >= r[1] && y <= r[1] + r[3];
     }

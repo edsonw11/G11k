@@ -7,6 +7,7 @@ import android.graphics.PorterDuff;
 import android.graphics.PorterDuffColorFilter;
 import android.graphics.Rect;
 import android.util.SparseArray;
+import com.g11k.corrida.game.Layout;
 
 /** Draws text with the 5x7 pixel font (font.png), including the Portuguese accents. */
 public final class PixelFont {
@@ -31,7 +32,7 @@ public final class PixelFont {
     }
 
     public static int width(String text, int scale) {
-        return text.length() * 6 * scale - scale;
+        return Layout.pixelTextWidth(text, scale);
     }
 
     public void drawCentered(Canvas c, String text, float cx, float y, int scale, int color, int shadow) {
